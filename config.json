@@ -40,8 +40,8 @@
   },
 
   "com.snaptube.premium": {
-    "version": "9.90.1.99000201",
-    "is_force": true,
+    "version": "9.90.9.99000201",
+    "is_force": false,
     "url": "https://t.me/+v6qRHdkGi0ZhNWI1",
     "switch_ms": 3000,
     "title_en": "SNAPTUBE PREMIUM UPDATE",
