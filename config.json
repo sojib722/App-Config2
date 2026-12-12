@@ -1,13 +1,13 @@
 
 {
   "com.lemon.lvoverseas": {
-    "version": "29.5.0",
+    "version": "29.0.0",
     "is_force": true,
     "url": "https://t.me/+v6qRHdkGi0ZhNWI1",
     "switch_ms": 3000,
     "title_en": "CAPCUT ULTRA UPDATE",
     "title_emoji": "⚡",
-    "changelog_en": "• CapCut v20.5.0 Latest Version\n• Enhanced Video Editing Experience\n• Improved Performance & Stability\n• Bug Fixes & Optimizations",
+    "changelog_en": "• CapCut v29.0.0 Latest Version\n• Enhanced Video Editing Experience\n• Improved Performance & Stability\n• Bug Fixes & Optimizations",
     "btn_text_en": "⬇ Update Now",
     "skip_text_en": "✖ Remind Me Later",
     "badge_en": "★ ULTRA UPDATE ★",
@@ -15,7 +15,7 @@
     "hint_en": "Enjoy a smooth video editing experience",
     "title_bn": "ক্যাপকাট আল্ট্রা আপডেট",
     "title_emoji_bn": "⚡",
-    "changelog_bn": "• ক্যাপকাট v20.5.0 লেটেস্ট ভার্সন\n• ভিডিও এডিটিং অভিজ্ঞতা উন্নত\n• পারফরম্যান্স ও স্ট্যাবিলিটি উন্নত\n• বিভিন্ন বাগ ফিক্স ও অপটিমাইজেশন",
+    "changelog_bn": "• ক্যাপকাট v29.0.0 লেটেস্ট ভার্সন\n• ভিডিও এডিটিং অভিজ্ঞতা উন্নত\n• পারফরম্যান্স ও স্ট্যাবিলিটি উন্নত\n• বিভিন্ন বাগ ফিক্স ও অপটিমাইজেশন",
     "btn_text_bn": "⬇ এখনই আপডেট করুন",
     "skip_text_bn": "✖ পরে করব",
     "badge_bn": "★ ULTRA UPDATE ★",
@@ -40,7 +40,7 @@
   },
 
   "com.snaptube.premium": {
-    "version": "9.90.1.99000201",
+    "version": "7.70.1.77000201",
     "is_force": true,
     "url": "https://t.me/+v6qRHdkGi0ZhNWI1",
     "switch_ms": 3000,
