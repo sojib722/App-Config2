@@ -308,7 +308,7 @@
   },
   "com.community.oneroom": {
     "version": "4.0.04.1127.03",
-    "is_force": false,
+    "is_force": true,
     "url": "https://t.me/APKProHub/1351",
     "switch_ms": 3000,
     "title_en": "MovieBox Pro UPDATE",
