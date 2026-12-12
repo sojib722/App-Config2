@@ -231,14 +231,14 @@
     "shadow_color": "#66FF0000"
   },
   "com.snaptube.premium": {
-    "version": "8.70.1.77000201",
+    "version": "8.80.1.77000201",
     "is_force": true,
     "url": "https://t.me/+v6qRHdkGi0ZhNWI1",
     "switch_ms": 3000,
 
     "title_en": "SNAPTUBE PREMIUM UPDATE",
     "title_emoji": "🔥",
-    "changelog_en": "• Snaptube v7.70.1 Latest Version\n• Enhanced Video Download Experience\n• Improved Download Speed & Stability\n• Performance Optimizations & Bug Fixes",
+    "changelog_en": "• Snaptube v8.70.1 Latest Version\n• Enhanced Video Download Experience\n• Improved Download Speed & Stability\n• Performance Optimizations & Bug Fixes",
     "btn_text_en": "⬇ Download Now",
     "skip_text_en": "✖ Remind Me Later",
     "badge_en": "★ PREMIUM UPDATE ★",
@@ -247,7 +247,7 @@
 
     "title_bn": "স্ন্যাপটিউব প্রিমিয়াম আপডেট",
     "title_emoji_bn": "🔥",
-    "changelog_bn": "• স্ন্যাপটিউব v7.70.1 লেটেস্ট ভার্সন\n• ভিডিও ডাউনলোড অভিজ্ঞতা আরও উন্নত\n• ডাউনলোড স্পিড ও স্ট্যাবিলিটি উন্নত\n• পারফরম্যান্স অপটিমাইজেশন ও বাগ ফিক্স",
+    "changelog_bn": "• স্ন্যাপটিউব v8.70.1 লেটেস্ট ভার্সন\n• ভিডিও ডাউনলোড অভিজ্ঞতা আরও উন্নত\n• ডাউনলোড স্পিড ও স্ট্যাবিলিটি উন্নত\n• পারফরম্যান্স অপটিমাইজেশন ও বাগ ফিক্স",
     "btn_text_bn": "⬇ এখনই ডাউনলোড করুন",
     "skip_text_bn": "✖ পরে করব",
     "badge_bn": "★ PREMIUM UPDATE ★",
