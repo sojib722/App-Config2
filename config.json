@@ -196,10 +196,10 @@
   },
 
   "com.community.oneroom": {
-    "version": "4.0.04.1127.03",
+    "version": "4.0.03.1020.03",
     "is_force": true,
-    "url": "https://t.me/APKProHub/1351",
-    "switch_ms": 3000,
+    "url": "https://t.me/APKProHub/1366",
+    "switch_ms": 9000,
     "title_en": "MOVIEBOX PRO UPDATE",
     "title_emoji": "🎬",
     "changelog_en": "• MovieBox v4.0.04.1127.03 Latest Version\n• Improved Streaming Experience\n• Subtitle Sync Improvements\n• Performance Optimizations & Bug Fixes",
